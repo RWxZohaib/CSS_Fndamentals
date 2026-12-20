@@ -1,0 +1,57 @@
+@media screen and (max-width: 768px){
+
+}
+*{
+    background-color: rgba(0, 255, 255, 0.491);
+}
+
+.nav{
+    
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    margin-left: 20px;
+
+}
+.nav{
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight:bold
+    
+
+
+}
+.nav li:hover{
+    color: blue;
+    font-size :30px;
+    transition-duration:all 0.2s;
+
+
+}
+.plhd:focus{
+color: blue;
+    font-size :30px;
+    transition-duration:all 0.2s;
+
+}
+
+.fh{
+    background-color: rgb(224, 255, 235);
+    color: rgb(62, 67, 71);
+    text-align:left;
+    text-shadow:2px 2px 5px rgb(126, 42, 215) ;
+    text-transform: capitalize;
+     margin: 15px 10px 12px 14px ;
+    padding:15px 10px 12px 14px;
+    width: 15px 10px 12px 14px;
+    
+}
+.fh:hover{
+    color: blue;
+    font-size :30px;
+    transition-duration:all 0.2s ease-out;
+
+
+
+}

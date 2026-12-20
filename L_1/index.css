@@ -1,0 +1,39 @@
+.title{
+    background-color: rgb(255, 224, 246);
+    color: rgb(62, 67, 71);
+    border: 4px dotted rgb(51, 38, 188);
+    text-align:left;
+    text-decoration: line-through dotted red;
+    text-shadow:2px 2px 5px rgb(126, 42, 215) ;
+    text-transform: capitalize;
+     margin: 15px 10px 12px 14px ;
+    padding:15px 10px 12px 14px;
+    width: 15px 10px 12px 14px;
+    
+}
+.Container{
+    background-color: rgb(224, 255, 235);
+    color: rgb(62, 67, 71);
+    border: 4px dotted rgb(51, 38, 188);
+    text-align:left;
+    text-decoration: line-through dotted red;
+    text-shadow:2px 2px 5px rgb(126, 42, 215) ;
+    text-transform: capitalize;
+     margin: 15px 10px 12px 14px ;
+    padding:15px 10px 12px 14px;
+    width: 15px 10px 12px 14px;
+
+}
+.last{
+
+ background-color: rgb(251, 251, 33);
+    color: white;
+    border: 4px solid red;
+    text-align: right;
+    text-decoration: line-through solid red;
+    text-shadow:2px 2px 5px rgb(230, 17, 17) ;
+    text-transform: lowercase;  
+     margin: 15px 10px 12px 14px ; 
+    padding:15px 10px 12px 14px;
+    width: 15px 10px 12px 14px;
+}
